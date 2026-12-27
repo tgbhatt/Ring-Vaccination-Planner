@@ -3,7 +3,7 @@
 A planning tool for outbreak response teams. Given a contact network and the confirmed cases, it works out who should be vaccinated so that every risky contact link around the cases is protected, using as few doses as possible. It also gives the public a privacy-safe way to check whether they were exposed at a venue.
 
 Advanced Algorithm, CIA 3 project, ATLAS SkillTech University (2026 to 27).
-Team: Bhavya Patel and Tanushree.
+Team: Bhavya Patel and Tanushree Bhatt.
 
 ![Network console with rings and a plan](docs/screenshots/03-network-and-plan.png)
 
